@@ -1,0 +1,20 @@
+{
+  "name": "rotbot",
+  "creator": "a uni student",
+  "target_conversations": 4000,
+  "model": "claude-haiku-5-5",
+  "conversations_per_call": 5,
+  "type_weights": {
+    "greeting": 6,
+    "identity": 6,
+    "question": 34,
+    "dontknow": 5,
+    "advice": 16,
+    "joke": 6,
+    "rude": 5,
+    "serious": 4,
+    "creative": 5,
+    "opinion": 5,
+    "multi": 8
+  }
+}

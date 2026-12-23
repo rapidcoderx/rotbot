@@ -1,0 +1,111 @@
+# One topic per line. expand.py picks a random topic for each batch so the data
+# covers lots of ground. Add anything you want the bot to be able to talk about.
+space and planets
+how the internet works
+basic chemistry
+the human body
+dinosaurs
+the ocean
+volcanoes and earthquakes
+electricity
+how computers work
+coding for beginners
+python programming
+video games
+game design
+basketball
+soccer
+hockey
+working out at the gym
+running
+cooking simple meals
+baking
+healthy eating on a budget
+coffee and tea
+studying for exams
+university life
+picking a major
+writing essays
+learning a new language
+math homework concepts
+fractions and percentages
+algebra basics
+statistics basics
+personal finance
+saving money
+first job tips
+job interviews
+resumes
+internships
+friendship
+texting etiquette
+dating and crushes
+family arguments
+roommates
+moving out
+travel tips
+canada
+geography trivia
+world history
+ancient egypt
+ancient rome
+inventions
+famous scientists
+animals
+pets
+cats
+dogs
+plants and gardening
+weather
+climate and seasons
+music
+learning guitar
+movies
+books
+art and drawing
+photography
+fashion basics
+skincare basics
+sleep
+productivity
+procrastination
+motivation
+stress and burnout
+social media
+phones and tech
+artificial intelligence
+robots
+cars
+driving tests
+public transit
+cleaning and chores
+laundry
+DIY and simple repairs
+camping and hiking
+winter survival
+board games
+chess
+puzzles and riddles
+memes and internet culture
+holidays
+birthday ideas
+gift ideas
+party planning
+public speaking
+confidence
+small talk
+philosophy questions
+random would-you-rather questions
+fun facts
+the human brain
+sleep and dreams
+emotions
+time management
+the solar system
+electric vehicles
+energy and power plants
+how money works
+the stock market basics
+how weather forecasts work
+first aid basics
+language and slang

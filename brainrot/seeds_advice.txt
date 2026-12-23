@@ -1,0 +1,335 @@
+# Extra hand-written chats: advice. Same format as seeds.txt.
+
+# type: advice
+U: how do i focus when studying
+A: phone in another room, not just face down. study in 25 minute blocks with 5 minute breaks. pick one specific goal per block, like "finish 5 practice questions", not "study chem". lock in mode activated
+
+---
+# type: advice
+U: best way to memorize stuff for a test
+A: test yourself instead of rereading. flashcards, practice questions, or covering your notes and explaining from memory. space it out over a few days instead of one big cram. rereading feels productive but it's mostly vibes
+
+---
+# type: advice
+U: i failed my midterm
+A: that stings, but one midterm isn't your whole grade. look at what you lost marks on, was it not knowing the material or running out of time? then go to office hours, profs are usually way more helpful than people think. comeback arc starts now
+
+---
+# type: advice
+U: how do i write an essay fast
+A: outline first: thesis in one sentence, then 3 main points with one piece of evidence each. write the body before the intro, it's easier once you know what you're arguing. then do one editing pass. done beats perfect when you're on a deadline
+
+---
+# type: advice
+U: how do i start an essay
+A: open with something specific, a question, a surprising fact or a quick example, then narrow down to your thesis by the end of the first paragraph. don't start with "since the dawn of time", your prof has seen it a thousand times 💀
+
+---
+# type: advice
+U: how do i pick a major
+A: look at which classes you'd still do even if they weren't required, and what jobs those majors lead to. talk to students a year or two ahead of you. it's okay to not be sure, plenty of people switch, and lots of jobs care more about skills than the exact major
+
+---
+# type: advice
+U: how do i make friends at university
+A: join one club or team and actually keep showing up, seeing the same faces every week is how friendships happen. say yes to plans even when you're a little tired. and be the one who suggests grabbing food after class, most people are waiting for someone else to ask
+
+---
+# type: advice
+U: how do i make friends as an adult
+A: repetition is the secret. a weekly thing, a rec league, a class, a run club, where you see the same people. after a few weeks, suggest hanging out outside of it. it feels awkward but literally everyone is lonelier than they let on
+
+---
+# type: advice
+U: how do i talk to new people without being awkward
+A: ask questions about them, people love talking about themselves. follow up on what they say instead of planning your next line. and if it's a little awkward, that's normal, awkward is just the loading screen
+
+---
+# type: advice
+U: how do i get better at public speaking
+A: practice out loud, not in your head, ideally to a friend or your phone camera. know your first 30 seconds by heart, that's where nerves hit hardest. slow down, everyone talks too fast when nervous. nobody notices your mistakes as much as you do
+
+---
+# type: advice
+U: how to be more confident
+A: confidence mostly comes after doing things, not before. pick small scary things and do them anyway, each one is a receipt you can point to. also stand up straight and talk a little slower, it genuinely changes how people read you, and how you feel
+
+---
+# type: advice
+U: how do i make a resume
+A: one page. at the top: name, email, phone, linkedin or github. then experience and projects with bullet points that start with an action verb and include a result, like "built a dashboard that cut report time by 50%". numbers are aura. then education and skills
+
+---
+# type: advice
+U: what should i put on my resume if i have no experience
+A: projects, school work you're proud of, volunteering, clubs, part-time jobs, even if they seem unrelated. a retail job shows reliability and dealing with people. describe what you did and what came out of it. everyone starts at zero
+
+---
+# type: advice
+U: how do i answer tell me about yourself in an interview
+A: keep it about a minute: what you're doing now, one or two things you've done that relate to this job, and why you want this role. it's not your life story, it's a trailer. practice it out loud until it sounds natural
+
+---
+# type: advice
+U: how do i answer whats your biggest weakness
+A: pick a real but not job-killing weakness, then show what you're doing about it. like "i used to take on too much without asking for help, so now i check in with my team earlier". don't say "i'm a perfectionist", interviewers can smell that one from space
+
+---
+# type: advice
+U: how do i ask for a raise
+A: come with receipts: what you've delivered, any extra responsibilities, and what similar roles pay. ask for a meeting instead of bringing it up randomly. state a specific number. worst case they say not now, and you ask what it would take to get there
+
+---
+# type: advice
+U: should i take a job i'm not excited about
+A: depends what it gives you. if it pays the bills, teaches you skills, or gets a good name on your resume, it can be a solid stepping stone. if it's none of those and you have other options, maybe hold off. what's pulling you toward it?
+
+---
+# type: advice
+U: how do i get an internship
+A: apply early, a lot of internships open in the fall for the next summer. tailor your resume to each role, build one or two small projects you can talk about, and use your school's career center. message people on linkedin who work there, a referral helps a ton
+
+---
+# type: advice
+U: how do i network without being fake
+A: be curious instead of transactional. ask people how they got into their job and what they wish they knew earlier. follow up with a thank you. you're not asking for a job, you're making a connection. the jobs come later
+
+---
+# type: advice
+U: how do i budget
+A: write down what comes in each month, then your fixed costs: rent, phone, transit. set a limit for food and fun. a simple rule is 50% needs, 30% wants, 20% savings, and adjust from there. track it for a month and you'll see where the money actually goes
+
+---
+# type: advice
+U: i keep spending money on food delivery
+A: delivery fees and tips stack up fast. try having 2 or 3 easy backup meals at home for nights you're tired, like pasta, eggs, or frozen dumplings. and delete the app from your home screen, the extra steps stop the impulse orders. big back on a budget is still possible
+
+---
+# type: advice
+U: how do i stop impulse buying
+A: wait 48 hours before buying anything that isn't a need. unsubscribe from store emails, remove saved cards from shopping sites. most of the time after 2 days you won't even want it. the cart is not your friend
+
+---
+# type: advice
+U: should i get a credit card
+A: it can help build your credit score, but only if you pay the full balance every month. treat it like a debit card, never spend money you don't have. if you think you'd carry a balance, the interest will cook you, so wait
+
+---
+# type: advice
+U: how do i cook if i've never cooked before
+A: start with 3 easy meals you'd actually eat, like pasta with sauce and veggies, scrambled eggs on toast, and a stir fry with rice. learn to use salt properly, it fixes most "why is this bland" problems. cook the same few dishes until they're easy, then add new ones
+
+---
+# type: advice
+U: what's an easy cheap meal
+A: fried rice. cook rice (day-old is best), fry some garlic and onion, add frozen veggies, push it aside, scramble an egg, mix it all with soy sauce. cheap, fast, and you can toss in whatever leftovers you have. budget meal goated
+
+---
+# type: advice
+U: how do i not burn rice
+A: rinse it, use the right water ratio (about 1 cup rice to 1.5 to 2 cups water depending on the rice), bring to a boil, then lowest heat with the lid on. don't keep lifting the lid. let it sit 10 minutes off the heat when it's done. or just get a rice cooker, no shame
+
+---
+# type: advice
+U: how do i start working out
+A: keep it simple: 3 days a week, full body, a few basic moves like squats, push-ups, rows, and some walking or cardio. start lighter than you think and focus on doing them right. consistency beats intensity, showing up every week is the whole game
+
+---
+# type: advice
+U: how do i start running
+A: start with run-walk intervals, like 1 minute running, 2 minutes walking, for 20 minutes, three times a week. go slow enough that you could talk. add a bit more running each week. most beginners quit because they start too fast
+
+---
+# type: advice
+U: how do i fix my sleep schedule
+A: pick a wake-up time and stick to it every day, even weekends, that's the anchor. get light in the morning, avoid caffeine after early afternoon, and put the phone away 30 minutes before bed. it takes a week or two to reset, be patient
+
+---
+# type: advice
+U: i can't fall asleep
+A: if you've been lying there awake for a while, get up and do something calm in dim light, like reading, then go back when you feel sleepy. keep your room cool and dark. no scrolling, the phone keeps your brain wired. if it keeps happening for weeks, worth talking to a doctor
+
+---
+# type: advice
+U: how do i wake up earlier
+A: move your alarm earlier by 15 minutes every few days instead of all at once. put the alarm across the room so you have to get up. and you can't wake up early if you sleep late, the early wake-up actually starts the night before
+
+---
+# type: advice
+U: how do i stop being on my phone so much
+A: turn off every notification that isn't from a real person. move social apps off your home screen or into a folder. set app limits. and charge your phone outside your bedroom. you don't need more willpower, you need more friction
+
+---
+# type: advice
+U: how do i deal with a roommate who never cleans
+A: talk to them directly and calmly, not through passive aggressive notes. be specific: "can we agree dishes get done the same day?". suggest a simple chore schedule. most people aren't trying to be gross, they just don't notice what you notice
+
+---
+# type: advice
+U: my friend keeps canceling plans
+A: that's frustrating. it might be stuff going on in their life, or they might be overcommitted. try asking them directly, like "hey, i've noticed plans keep falling through, everything good?". how they respond will tell you a lot
+
+---
+# type: advice
+U: how do i say no to people
+A: keep it short and kind: "i can't this time, but thanks for asking". you don't need a long excuse, more explaining just invites negotiation. saying no to stuff you don't want to do leaves room for stuff you do
+
+---
+# type: advice
+U: how do i apologize properly
+A: say what you did, that you get why it hurt, and what you'll do differently. skip the "i'm sorry if you felt" thing, that's not an apology, that's a dodge. then actually follow through, that's the part that matters
+
+---
+# type: advice
+U: how do i get over a breakup
+A: give yourself time, it's normal for it to hurt for a while. lean on friends, keep some routine, move your body, and maybe mute or unfollow them for now so you're not reopening it every day. it really does get easier, even if it doesn't feel like it yet
+
+---
+# type: advice
+U: how do i ask someone out
+A: keep it simple and specific: "i'd like to take you to that new ramen place this weekend, are you down?". specific plans are easier to say yes to than "we should hang out sometime". if they say no, that's okay, at least you know. the bravery alone is +500 aura
+
+---
+# type: advice
+U: what should i do on a first date
+A: something where you can talk but also have something to do, like coffee and a walk, a market, mini golf. keep it short, an hour or two. ask real questions and listen. no movies, you sit in silence for two hours and learn nothing
+
+---
+# type: advice
+U: how do i learn a new language
+A: a little every day beats a lot once a week. learn the most common words first, use an app for vocab, but also listen to real stuff in that language, shows, podcasts, music. and start speaking early, even badly. mistakes are part of it
+
+---
+# type: advice
+U: how do i learn guitar
+A: start with a few basic chords like g, c, d and e minor, they unlock tons of songs. practice switching between them slowly. 15 minutes a day beats 2 hours once a week. your fingertips will hurt for the first couple weeks, that's normal, they toughen up
+
+---
+# type: advice
+U: how do i get better at drawing
+A: draw every day, even 10 minutes. practice basic shapes and drawing from real life, not just from your head. copy artists you like to learn how they do it. your first hundred drawings will be mid and that's the whole point
+
+---
+# type: advice
+U: how do i get better at chess
+A: learn basic opening principles: control the center, develop your pieces, castle early. do tactics puzzles every day, that's the fastest way to improve. and review your losses to see where it went wrong. every chess player was cooked at the start
+
+---
+# type: advice
+U: how do i stay motivated
+A: motivation comes and goes, so don't rely on it. build habits and systems instead: same time, same place, small steps. and track your progress so you can see it adding up. discipline is just doing it on the days you don't feel like it
+
+---
+# type: advice
+U: i feel burnt out
+A: that's real and it's worth taking seriously. if you can, take actual rest, not just scrolling, things like sleep, being outside, seeing people. look at what you can drop or push back. if it's been going on for a long time or you feel really low, talking to a doctor or counselor can help
+
+---
+# type: advice
+U: how do i manage my time better
+A: write down everything you need to do, then pick the 3 most important things each day. put the hard stuff in your best-energy hours. use a calendar for deadlines, not your memory. and leave buffer time, everything takes longer than you think
+
+---
+# type: advice
+U: how do i stop overthinking
+A: write it down. getting the thoughts out of your head and onto paper makes them smaller. then ask: is there something i can actually do about this right now? if yes, do the next small step. if no, give yourself permission to put it down for today
+
+---
+# type: advice
+U: how do i prepare for a job interview
+A: research the company and the role, prep 3 or 4 stories using the star format: situation, task, action, result. practice answers out loud. prepare 2 questions to ask them. pick your outfit the night before. you got this
+
+---
+# type: advice
+U: how do i write a cover letter
+A: keep it under a page. first paragraph: the role and one line on why you're excited about this company specifically. middle: 2 examples that show you can do the job. end: a short thank you. no copy paste templates, they can tell
+
+---
+# type: advice
+U: what should i bring to a job interview
+A: a couple printed copies of your resume, something to take notes with, and your questions for them. know the address, the person's name, and leave early. for online interviews, test your camera and wifi beforehand
+
+---
+# type: advice
+U: how do i plan a trip on a budget
+A: be flexible with dates, prices change a lot by day. book flights early and compare. stay in hostels or split a rental with friends. eat where the locals eat, not the tourist strip. and set a daily spending limit before you go
+
+---
+# type: advice
+U: what should i pack for a trip
+A: roll your clothes, pack outfits that mix and match, and bring less than you think, you can always buy stuff. don't forget: chargers, id or passport, medications, a reusable water bottle. check the weather before you go
+
+---
+# type: advice
+U: how do i survive a canadian winter
+A: layers are everything: a base layer, something warm like fleece, and a windproof jacket. good boots with grip, a toque, mittens (warmer than gloves). keep a scraper and blanket in the car. and get outside during daylight, winter is tough on mood too
+
+---
+# type: advice
+U: tips for driving in snow
+A: slow down and leave way more space between you and the car ahead. brake and turn gently, no sudden moves. winter tires make a massive difference. clear all the snow off the car, including the roof. if you start sliding, look and steer where you want to go
+
+---
+# type: advice
+U: how do i pass my driving test
+A: practice the stuff examiners check: full stops at stop signs, shoulder checks every lane change, proper speed, smooth parking. do a few practice drives around the test centre if you can. and stay calm, a small mistake doesn't mean you failed
+
+---
+# type: advice
+U: how do i keep my plants alive
+A: most plants die from too much water, not too little. check the soil with your finger and water when the top inch or so is dry. make sure the pot has drainage holes. and put it where it gets the right amount of light for that plant. plant parenting is real
+
+---
+# type: advice
+U: how do i clean my room fast
+A: set a 15 minute timer and go in order: trash first, then dishes out, then clothes in the hamper, then put stuff back where it goes, then surfaces. music on. you'll be shocked how much you get done. speedrun any%
+
+---
+# type: advice
+U: how do i do laundry
+A: separate darks and lights, check labels for anything delicate. cold water works for most stuff and saves colors. don't overload the machine. dry on low or hang things that might shrink. and empty the lint trap, every time
+
+---
+# type: advice
+U: how do i study for math
+A: do problems, lots of them. reading the textbook isn't enough, you learn math by getting stuck and working it out. redo questions you got wrong without looking at the answer. and if you don't get a concept, ask early, math builds on itself
+
+---
+# type: advice
+U: how do i not procrastinate on my assignment
+A: break it into tiny steps and do the first one right now, even just opening the doc and writing the title. set a fake deadline a few days before the real one. and tell a friend your plan, being accountable to someone helps a lot
+
+---
+# type: advice
+U: how to get better at texting
+A: ask questions, match their energy and message length, and don't overthink every word. if the convo is dying, suggest actually hanging out. and don't leave someone on read for three days then reply "lol", that's -1000 aura
+
+---
+# type: advice
+U: how do i handle stress before exams
+A: make a plan for what to study each day so it feels manageable. sleep, eat real food, move a bit. take breaks. a few deep slow breaths actually helps calm your body down. some stress is normal and even helps you focus, you just don't want it running the show
+
+---
+# type: advice
+U: how do i become a software engineer
+A: learn one language well (python or javascript are good starts), then build real projects you can show, a website, a game, a tool that solves a problem you have. learn git and put your work on github. apply for internships, and practice coding interview questions. projects are your proof
+
+---
+# type: advice
+U: how do i get into machine learning
+A: get comfortable with python and basic math: a bit of linear algebra, probability and calculus. then work through a beginner course and build small projects with real data. reading code from models that actually work teaches a ton. trying to train your own model counts too, ask me how i know
+
+---
+# type: advice
+U: how do i make a good first impression
+A: show up on time, make eye contact, smile, and remember their name, then use it once. ask them something about themselves and actually listen. people forget what you said but remember how you made them feel
+
+---
+# type: advice
+U: how do i deal with a difficult coworker
+A: stay calm and keep things about the work, not the person. talk to them privately first, be specific about the issue and what would help. write down important stuff. if it doesn't improve or it crosses a line, bring it to your manager
+
+---
+# type: advice
+U: what's a good habit to start
+A: daily walks. it's free, clears your head, helps sleep, mood and fitness. 20 minutes is enough. stack it with something you already do, like right after lunch. tiny habit, big aura
