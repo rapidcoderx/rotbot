@@ -20,7 +20,7 @@
 # =============================================================================
 set -euo pipefail
 
-NPROC=${NPROC:-8}                       # GPUs on the box
+NPROC=${NPROC:-}                        # GPUs to use (default: every GPU on the box)
 DEPTH=${DEPTH:-24}                      # 24 = GPT-2 grade. 20 = roughly 1/3 to 1/2 the cost, a bit weaker. 12 = cheap test run
 DEVICE_BATCH=${DEVICE_BATCH:-16}        # lower to 8 or 4 if you get CUDA out-of-memory
 SAVE_EVERY=${SAVE_EVERY:-500}           # pretraining checkpoint interval (resume point)
@@ -49,6 +49,8 @@ echo "personality data: $N_CONV conversations"
 [ "$N_CONV" -lt 500 ] && echo "WARNING: under 500 conversations, the personality will be weak. Ctrl-C now to fix, or wait 10s." && sleep 10
 GPUS=$(nvidia-smi -L 2>/dev/null | grep -c '^GPU' || true)
 GPUS=${GPUS:-0}
+NPROC=${NPROC:-$GPUS}
+[ "$NPROC" -ge 1 ] || { echo "no GPUs found"; exit 1; }
 echo "GPUs found: $GPUS (using $NPROC)"
 if [ "$GPUS" -lt "$NPROC" ]; then
     echo "fewer GPUs than NPROC=$NPROC. Set NPROC=$GPUS."
