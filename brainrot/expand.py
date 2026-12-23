@@ -182,6 +182,8 @@ def main():
                     for other in futures:
                         other.cancel()
     print(f"done: +{stats['made']} conversations ({stats['failed']} failed calls) -> {out_path}")
+    if stats["made"] == 0 and stats["failed"] > 0:
+        sys.exit("every API call failed: check the API key and that the account has credit")
     print("next: python brainrot/filter.py")
 
 

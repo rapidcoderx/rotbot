@@ -47,6 +47,16 @@ def page():
             tail = f.read().decode("utf-8", "replace").replace("\r", "\n").splitlines()[-60:]
     except FileNotFoundError:
         tail = ["(log not created yet)"]
+    data_log = os.path.join(BASE, "brainrot_data.log")
+    if os.path.exists(os.path.join(BASE, ".done_data")):
+        data_state = "done"
+    elif os.path.exists(data_log):
+        with open(data_log, errors="replace") as f:
+            lines = [l.strip() for l in f.read().splitlines() if l.strip()]
+        data_state = "running: " + (lines[-1][:120] if lines else "starting")
+    else:
+        data_state = "waiting"
+    rows.insert(1, f'<li class="{"done" if data_state == "done" else "running"}">personality data (background) <b>{html.escape(data_state)}</b></li>')
     hours = (time.time() - STARTED) / 3600
     cost = f" · about ${hours * args.dph:.2f} spent since this page started" if args.dph else ""
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><meta http-equiv="refresh" content="20">

@@ -27,7 +27,7 @@ SAVE_EVERY=${SAVE_EVERY:-500}           # pretraining checkpoint interval (resum
 FP8=${FP8:---fp8}                       # H100/H200 only; set FP8= for A100s
 BRAINROT_FILE=${BRAINROT_FILE:-brainrot/data/brainrot.jsonl}
 BRAINROT_EPOCHS=${BRAINROT_EPOCHS:-2}   # passes over brainrot.jsonl (which already repeats each hand-written chat 3x). higher = stronger personality, more memorizing
-SMOLTALK_KEEP=${SMOLTALK_KEEP:-2000}    # normal chats mixed into the personality stage so it doesn't forget how to talk
+SMOLTALK_KEEP=${SMOLTALK_KEEP:-3000}    # normal chats mixed into the personality stage so it doesn't forget how to talk
 WANDB_RUN=${WANDB_RUN:-dummy}           # set to a name after `wandb login` to get live charts
 TAG=d${DEPTH}
 
@@ -65,6 +65,22 @@ fi
 uv sync --extra gpu
 source .venv/bin/activate
 [ "$WANDB_RUN" != "dummy" ] && echo "logging to wandb run: $WANDB_RUN"
+
+# --- personality data (in the background, alongside pretraining) ------------------
+# With ANTHROPIC_API_KEY set, brainrot/expand.py writes ~4,000 extra chats while the GPUs
+# pretrain, so it costs no GPU time. Without a key, the hand-written chats are used alone.
+DATA_PID=""
+if ! is_done data; then
+    if [ -n "${ANTHROPIC_API_KEY:-}" ]; then
+        stage "personality data: generating with the Anthropic API in the background (log: brainrot_data.log)"
+        uv pip install -q anthropic
+        ( cd brainrot && python expand.py && mark_done data ) > "$NANOCHAT_BASE_DIR/brainrot_data.log" 2>&1 &
+        DATA_PID=$!
+    else
+        echo "no ANTHROPIC_API_KEY set: using the hand-written chats only"
+        mark_done data
+    fi
+fi
 
 # --- 1. data + tokenizer ----------------------------------------------------------
 if ! is_done tokenizer; then
@@ -119,6 +135,11 @@ fi
 
 # --- 5. personality fine-tune ("after") -------------------------------------------
 if ! is_done brainrot; then
+    if [ -n "$DATA_PID" ]; then
+        echo "waiting for the personality data to finish generating..."
+        wait $DATA_PID || echo "WARNING: data generation stopped early (see $NANOCHAT_BASE_DIR/brainrot_data.log). using what was generated."
+    fi
+    (cd brainrot && python seeds_to_jsonl.py && python filter.py) | tee -a "$NANOCHAT_BASE_DIR/brainrot_data.log"
     stage "5/6 personality fine-tune -> chatsft_checkpoints/brainrot"
     # starts from the general chat model, mostly brainrot data plus a slice of normal chats.
     # 1024-token sequences and a smaller batch give more update steps on this small dataset.
