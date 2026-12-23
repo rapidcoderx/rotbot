@@ -47,9 +47,13 @@ fi
 N_CONV=$(wc -l < "$BRAINROT_FILE")
 echo "personality data: $N_CONV conversations"
 [ "$N_CONV" -lt 500 ] && echo "WARNING: under 500 conversations, the personality will be weak. Ctrl-C now to fix, or wait 10s." && sleep 10
-GPUS=$(nvidia-smi -L 2>/dev/null | wc -l || echo 0)
+GPUS=$(nvidia-smi -L 2>/dev/null | grep -c '^GPU' || true)
+GPUS=${GPUS:-0}
 echo "GPUs found: $GPUS (using $NPROC)"
-[ "$GPUS" -lt "$NPROC" ] && { echo "fewer GPUs than NPROC=$NPROC. Set NPROC=$GPUS."; exit 1; }
+if [ "$GPUS" -lt "$NPROC" ]; then
+    echo "fewer GPUs than NPROC=$NPROC. Set NPROC=$GPUS."
+    exit 1
+fi
 
 # --- environment ------------------------------------------------------------------
 stage "setup"
